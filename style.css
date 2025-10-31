@@ -1,0 +1,43 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Verdana, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    margin: 15px auto;
+    border: 1px solid #ccc;
+    width: 320px;
+    border-radius: 6px;
+}
+
+input {
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+button {
+    margin-top: 5px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+p {
+    font-weight: bold;
+    color: #333;
+}

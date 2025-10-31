@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My JavaScript Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My JavaScript Practice Page</h1>
+
+    <!-- Reverse String -->
+    <div class="box">
+        <h2>1. Reverse a String</h2>
+        <input type="text" id="textInput" placeholder="Type something">
+        <button onclick="reverseText()">Show Reverse</button>
+        <p id="reverseOutput"></p>
+    </div>
+
+    <!-- Palindrome -->
+    <div class="box">
+        <h2>2. Palindrome Checker</h2>
+        <input type="text" id="numberInput" placeholder="Enter numbers">
+        <button onclick="checkIfPalindrome()">Check</button>
+        <p id="palindromeOutput"></p>
+    </div>
+
+    <!-- Tip Calculator -->
+    <div class="box">
+        <h2>3. Tip Calculator</h2>
+        <label>Bill Subtotal: </label>
+        <input type="number" id="billAmount" placeholder="Enter subtotal">
+        <br>
+        <label>Tip Percent: </label>
+        <input type="number" id="tipPercent" placeholder="Enter tip %">
+        <br>
+        <button onclick="findTotal()">Calculate</button>
+        <p id="totalOutput"></p>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
